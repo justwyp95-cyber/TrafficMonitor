@@ -68,9 +68,9 @@
 
 前往本仓库的 [**Releases 页面**](../../releases) 下载最新版本（无需安装 Python）：
 
-- **安装版（推荐）**：`线路流量监控-安装版-2.1.0-Windows-x64.msi`
+- **安装版（推荐）**：`TrafficMonitor-Setup-2.1.0-Windows-x64.msi`
   - 为当前 Windows 用户安装，自动创建桌面与开始菜单快捷方式，可在「Windows 设置 → 应用」中修复或卸载。
-- **免安装绿色版**：`线路流量监控-Windows-x64.zip`
+- **免安装绿色版**：`TrafficMonitor-Portable-2.1.0-Windows-x64.zip`
   - 解压后双击 `线路流量监控.exe` 即可运行。
 
 > **系统要求**：64 位 Windows 10 或 Windows 11；被监控端为开启 SSH 密码登录的 Linux 服务器。
